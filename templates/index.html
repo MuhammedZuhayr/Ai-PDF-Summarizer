@@ -1,0 +1,1313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Academic PDF Summarizer</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Navigation */
+        nav {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 1rem 0;
+            margin-bottom: 2rem;
+            border-radius: 15px;
+        }
+
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: white;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            transition: opacity 0.3s;
+            cursor: pointer;
+        }
+
+        .nav-links a:hover {
+            opacity: 0.8;
+        }
+
+        /* Pages */
+        .page {
+            display: none;
+            animation: fadeIn 0.5s ease-in;
+        }
+
+        .page.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Homepage */
+        .hero {
+            text-align: center;
+            color: white;
+            padding: 4rem 0;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .cta-button {
+            background: linear-gradient(45deg, #ff6b6b, #ee5a52);
+            color: white;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 4rem;
+        }
+
+        .feature-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 2rem;
+            border-radius: 20px;
+            text-align: center;
+            color: white;
+            transition: transform 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Summary Level Selection */
+        .level-selection {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 3rem;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .level-options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .level-card {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: 15px;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: 3px solid transparent;
+        }
+
+        .level-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .level-card.selected {
+            border-color: #fff;
+            transform: scale(1.05);
+        }
+
+        .level-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Upload Section */
+        .upload-section {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 3rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .upload-area {
+            border: 3px dashed #667eea;
+            border-radius: 15px;
+            padding: 3rem;
+            text-align: center;
+            transition: all 0.3s;
+            margin: 2rem 0;
+        }
+
+        .upload-area:hover {
+            border-color: #764ba2;
+            background: rgba(102, 126, 234, 0.1);
+        }
+
+        .upload-area.dragover {
+            border-color: #764ba2;
+            background: rgba(102, 126, 234, 0.2);
+        }
+
+        .file-input {
+            display: none;
+        }
+
+        .upload-button {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 1rem;
+            margin: 1rem;
+        }
+
+        .upload-button:hover {
+            opacity: 0.9;
+        }
+
+        .upload-button:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .file-info {
+            margin-top: 1rem;
+            padding: 1rem;
+            background: #f8f9fa;
+            border-radius: 10px;
+            display: none;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 10px;
+            background: #e9ecef;
+            border-radius: 5px;
+            overflow: hidden;
+            margin: 1rem 0;
+            display: none;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            width: 0%;
+            transition: width 0.3s;
+        }
+
+        /* Results Section */
+        .results-section {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 2rem;
+            margin-top: 2rem;
+            display: block;
+        }
+
+        .section-tabs {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .tab-button {
+            padding: 0.8rem 1.5rem;
+            border: none;
+            background: #f8f9fa;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .tab-button.active {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+        }
+
+        .section-content {
+            display: none;
+            padding: 2rem;
+            background: #f8f9fa;
+            border-radius: 15px;
+            position: relative;
+            min-height: 200px;
+            line-height: 1.6;
+        }
+
+        .section-content.active {
+            display: block;
+        }
+
+        .section-content h3 {
+            margin-bottom: 1rem;
+            color: #333;
+        }
+
+        .section-content p {
+            margin-bottom: 1rem;
+            text-align: justify;
+        }
+
+        .audio-controls {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .audio-btn {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 0.9rem;
+        }
+
+        .audio-btn:hover {
+            opacity: 0.8;
+        }
+
+        .audio-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .mind-map-container {
+            height: 500px;
+            background: white;
+            border-radius: 10px;
+            margin-top: 1rem;
+            border: 1px solid #dee2e6;
+            overflow: hidden;
+        }
+
+        .back-button {
+            background: linear-gradient(45deg, #6c757d, #495057);
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            margin: 1rem 0;
+        }
+
+        .back-button:hover {
+            opacity: 0.8;
+        }
+
+        .error-message, .success-message, .debug-info {
+            padding: 1rem;
+            border-radius: 10px;
+            margin: 1rem 0;
+            display: none;
+        }
+
+        .error-message {
+            background: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+
+        .success-message {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+
+        .debug-info {
+            background: #e2e3e5;
+            color: #383d41;
+            border: 1px solid #d1d3d4;
+            font-family: monospace;
+            font-size: 0.9rem;
+        }
+
+        .loading-spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #667eea;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 2s linear infinite;
+            margin: 20px auto;
+            display: none;
+        }
+
+        .status-indicator {
+            display: inline-block;
+            padding: 0.25rem 0.5rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            margin-left: 0.5rem;
+        }
+
+        .status-online {
+            background: #d4edda;
+            color: #155724;
+        }
+
+        .status-offline {
+            background: #f8d7da;
+            color: #721c24;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .nav-content {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            
+            .level-options {
+                grid-template-columns: 1fr;
+            }
+            
+            .section-tabs {
+                justify-content: center;
+            }
+
+            .audio-controls {
+                position: relative;
+                top: auto;
+                right: auto;
+                justify-content: center;
+                margin-bottom: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-content">
+            <div class="logo">AI PDF Summarizer</div>
+            <div class="nav-links">
+                <a href="#" onclick="showPage('home')">Home</a>
+                <a href="#" onclick="showPage('about')">About</a>
+                <a href="#" onclick="showPage('contact')">Contact</a>
+                <span id="statusIndicator" class="status-indicator status-offline">Checking...</span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        
+        <div id="home" class="page active">
+            <div class="hero">
+                <h1>AI-Powered Academic PDF Summarizer</h1>
+                <p>Transform lengthy research papers into concise, visual summaries with smart features</p>
+                <button class="cta-button" onclick="startSummarizing()">
+                    Start Summarizing
+                </button>
+            </div>
+
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">🧠</div>
+                    <h3>Visual Mind Maps</h3>
+                    <p>Convert summaries into interactive topic trees for better understanding</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Flexible Summary Levels</h3>
+                    <p>Choose from Short, Medium, or Detailed summaries based on your needs</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎧</div>
+                    <h3>Audio Mode</h3>
+                    <p>Listen to summaries with text-to-speech for hands-free learning</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📄</div>
+                    <h3>Section-wise Analysis</h3>
+                    <p>Get organized summaries for Abstract, Introduction, Methods, and more</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="about" class="page">
+            <div class="level-selection">
+                <h2>About AI PDF Summarizer</h2>
+                <p>This tool uses advanced AI to analyze academic papers and generate comprehensive summaries with visual mind maps.</p>
+                <div style="margin: 2rem 0; text-align: left;">
+                    <h3>Key Features:</h3>
+                    <ul style="margin: 1rem 0; padding-left: 2rem;">
+                        <li>Automatic section detection (Abstract, Introduction, Methods, etc.)</li>
+                        <li>Three summary levels: Short, Medium, Detailed</li>
+                        <li>Visual mind map generation using D3.js</li>
+                        <li>Text-to-speech audio playback</li>
+                        <li>Support for PDF documents up to 16MB</li>
+                        <li>Enhanced error handling and debugging</li>
+                    </ul>
+                    <h3>How it works:</h3>
+                    <p>Upload your PDF, choose a summary level, and our AI will analyze the content using advanced natural language processing to extract key points and generate organized summaries using K-means clustering and sentence transformers.</p>
+                </div>
+                <button class="back-button" onclick="showPage('home')">Back to Home</button>
+            </div>
+        </div>
+
+        
+        <div id="contact" class="page">
+            <div class="level-selection">
+                <h2>Contact & Support</h2>
+                <p>Need help or have questions about the AI PDF Summarizer?</p>
+                <div style="margin: 2rem 0; text-align: left;">
+                    <h3>Troubleshooting:</h3>
+                    <ul style="margin: 1rem 0; padding-left: 2rem;">
+                        <li>Ensure your PDF is text-based (not scanned images)</li>
+                        <li>File size should be under 16MB</li>
+                        <li>Check your internet connection</li>
+                        <li>Ensure backend is running on localhost:5000</li>
+                        <li>Try refreshing the page if upload fails</li>
+                    </ul>
+                    <h3>Technical Info:</h3>
+                    <p>This application uses Flask backend with sentence transformers for AI processing. All processing is done server-side for security and performance.</p>
+                    <h3>System Status:</h3>
+                    <button onclick="checkBackendHealth()" class="upload-button">Check Backend Status</button>
+                </div>
+                <button class="back-button" onclick="showPage('home')">Back to Home</button>
+            </div>
+        </div>
+
+        
+        <div id="level-selection" class="page">
+            <div class="level-selection">
+                <h2>Choose Your Summary Level</h2>
+                <p>Select how detailed you want your summary to be</p>
+                
+                <div class="level-options">
+                    <div class="level-card" onclick="selectLevel('short')">
+                        <h3>Short</h3>
+                        <p>Quick overview with key points only. Perfect for rapid scanning.</p>
+                        <small>1 sentence per topic</small>
+                    </div>
+                    <div class="level-card" onclick="selectLevel('medium')">
+                        <h3>Medium</h3>
+                        <p>Balanced summary with essential context. Great for understanding.</p>
+                        <small>2-3 sentences per topic</small>
+                    </div>
+                    <div class="level-card" onclick="selectLevel('detailed')">
+                        <h3>Detailed</h3>
+                        <p>Comprehensive summary with full context. Ideal for deep study.</p>
+                        <small>Complete context per topic</small>
+                    </div>
+                </div>
+
+                <button class="back-button" onclick="showPage('home')">Back to Home</button>
+            </div>
+        </div>
+
+        
+        <div id="upload" class="page">
+            <div class="upload-section">
+                <h2>Upload Your Research Paper</h2>
+                <p id="selected-level-info">Selected Level: <strong id="current-level"></strong></p>
+                
+                <div class="upload-area" id="uploadArea">
+                    <div class="upload-icon" style="font-size: 4rem; margin-bottom: 1rem;">📄</div>
+                    <h3>Drag & Drop your PDF here</h3>
+                    <p>or</p>
+                    <button class="upload-button" onclick="document.getElementById('fileInput').click()">
+                        Choose PDF File
+                    </button>
+                    <input type="file" id="fileInput" class="file-input" accept=".pdf" onchange="handleFileSelect(event)">
+                    <p style="margin-top: 1rem; color: #6c757d;">
+                        Supported format: PDF | Max size: 16MB
+                    </p>
+                </div>
+
+                <div class="file-info" id="fileInfo">
+                    <h4>Selected File:</h4>
+                    <p id="fileName"></p>
+                    <p id="fileSize"></p>
+                </div>
+
+                <div class="loading-spinner" id="loadingSpinner"></div>
+
+                <div class="progress-bar" id="progressBar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+
+                <div class="error-message" id="errorMessage"></div>
+                <div class="success-message" id="successMessage"></div>
+                <div class="debug-info" id="debugInfo"></div>
+
+                <button class="upload-button" id="processBtn" style="display: none;" onclick="processFile()">
+                    Generate Summary
+                </button>
+
+                <button class="back-button" onclick="showPage('level-selection')">Change Summary Level</button>
+            </div>
+        </div>
+
+        
+        <div id="results" class="page">
+            <div class="results-section" id="resultsSection">
+                <h2>Summary Results</h2>
+                <p>Summary Level: <strong id="result-level"></strong> | File: <strong id="result-filename"></strong></p>
+
+                <div class="section-tabs" id="sectionTabs">
+                    
+                </div>
+
+                <div id="sectionsContainer">
+                    
+                </div>
+
+                <button class="back-button" onclick="resetAndGoBack()">Upload Another PDF</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+    <script>
+        
+        let selectedLevel = '';
+        let currentAudio = null;
+        let summaryData = null;
+        let backendHealthy = false;
+
+        
+        const API_BASE = window.location.origin;
+
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('AI PDF Summarizer loaded');
+            checkBackendHealth();
+            setupEventListeners();
+        });
+
+        
+        function setupEventListeners() {
+            const uploadArea = document.getElementById('uploadArea');
+            const fileInput = document.getElementById('fileInput');
+
+            if (uploadArea && fileInput) {
+                uploadArea.addEventListener('dragover', handleDragOver);
+                uploadArea.addEventListener('dragleave', handleDragLeave);
+                uploadArea.addEventListener('drop', handleDrop);
+            }
+        }
+
+       
+        function checkBackendHealth() {
+            const statusIndicator = document.getElementById('statusIndicator');
+            
+            if (!statusIndicator) {
+                console.error('Status indicator element not found');
+                return;
+            }
+            
+            statusIndicator.textContent = 'Checking...';
+            statusIndicator.className = 'status-indicator status-offline';
+            
+            fetch(`${API_BASE}/health`)
+                .then(response => {
+                    console.log('Health check response status:', response.status);
+                    if (!response.ok) {
+                        throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+                    }
+                    return response.json();
+                })
+                .then(data => {
+                    console.log('Health check response:', data);
+                    if (data.status === 'healthy') {
+                        backendHealthy = true;
+                        statusIndicator.textContent = 'Online';
+                        statusIndicator.className = 'status-indicator status-online';
+                        console.log('Backend health check passed:', data);
+                    } else {
+                        throw new Error(`Backend status: ${data.status}`);
+                    }
+                })
+                .catch(error => {
+                    backendHealthy = false;
+                    statusIndicator.textContent = 'Offline';
+                    statusIndicator.className = 'status-indicator status-offline';
+                    console.error('Backend health check failed:', error);
+                    
+                    
+                    const currentPageId = document.querySelector('.page.active')?.id;
+                    if (currentPageId === 'home') {
+                        showError(`Backend connection failed: ${error.message}. Please ensure Flask server is running.`);
+                    }
+                });
+        }
+
+        
+        function showPage(pageId) {
+            document.querySelectorAll('.page').forEach(page => {
+                page.classList.remove('active');
+            });
+            const targetPage = document.getElementById(pageId);
+            if (targetPage) {
+                targetPage.classList.add('active');
+            }
+        }
+
+        function startSummarizing() {
+            if (!backendHealthy) {
+                showError('Backend server is not available. Please ensure the Flask server is running on localhost:5000');
+                return;
+            }
+            showPage('level-selection');
+        }
+
+        
+        function selectLevel(level) {
+            selectedLevel = level;
+            document.querySelectorAll('.level-card').forEach(card => {
+                card.classList.remove('selected');
+            });
+            
+            
+            const clickedCard = event.target.closest('.level-card');
+            if (clickedCard) {
+                clickedCard.classList.add('selected');
+            }
+            
+            setTimeout(() => {
+                const levelDisplay = document.getElementById('current-level');
+                if (levelDisplay) {
+                    levelDisplay.textContent = level.charAt(0).toUpperCase() + level.slice(1);
+                }
+                showPage('upload');
+            }, 500);
+        }
+
+       
+        function handleDragOver(e) {
+            e.preventDefault();
+            e.currentTarget.classList.add('dragover');
+        }
+
+        function handleDragLeave(e) {
+            e.currentTarget.classList.remove('dragover');
+        }
+
+        function handleDrop(e) {
+            e.preventDefault();
+            e.currentTarget.classList.remove('dragover');
+            const files = e.dataTransfer.files;
+            if (files.length > 0) {
+                handleFile(files[0]);
+            }
+        }
+
+       
+        function handleFileSelect(event) {
+            const file = event.target.files[0];
+            if (file) {
+                handleFile(file);
+            }
+        }
+
+        function handleFile(file) {
+            console.log('File selected:', file);
+            
+            if (file.type !== 'application/pdf') {
+                showError('Please select a PDF file.');
+                return;
+            }
+
+            const maxSize = 16 * 1024 * 1024; 
+            if (file.size > maxSize) {
+                showError('File size should be less than 16MB.');
+                return;
+            }
+
+            const fileNameEl = document.getElementById('fileName');
+            const fileSizeEl = document.getElementById('fileSize');
+            const fileInfoEl = document.getElementById('fileInfo');
+            const processBtnEl = document.getElementById('processBtn');
+            
+            if (fileNameEl) fileNameEl.textContent = file.name;
+            if (fileSizeEl) fileSizeEl.textContent = `Size: ${(file.size / 1024 / 1024).toFixed(2)} MB`;
+            if (fileInfoEl) fileInfoEl.style.display = 'block';
+            if (processBtnEl) processBtnEl.style.display = 'inline-block';
+            
+            hideError();
+        }
+
+        function processFile() {
+            if (!backendHealthy) {
+                showError('Backend server is not available. Please check the connection.');
+                return;
+            }
+
+            const fileInput = document.getElementById('fileInput');
+            const file = fileInput.files[0];
+            
+            if (!file) {
+                showError('Please select a file first.');
+                return;
+            }
+
+            console.log('Processing file:', file.name, 'Level:', selectedLevel);
+
+            
+            setLoadingState(true);
+            
+           
+            const formData = new FormData();
+            formData.append('file', file);
+            formData.append('level', selectedLevel);
+
+          
+            simulateProgress();
+
+           
+            fetch(`${API_BASE}/upload`, {
+                method: 'POST',
+                body: formData
+            })
+            .then(response => {
+                console.log('Upload response status:', response.status);
+                console.log('Upload response headers:', response.headers);
+                
+                if (!response.ok) {
+                    return response.json().then(errorData => {
+                        throw new Error(errorData.error || `HTTP ${response.status}: ${response.statusText}`);
+                    });
+                }
+                return response.json();
+            })
+            .then(data => {
+                console.log('Upload response data:', data);
+                
+                if (data.success) {
+                    summaryData = data;
+                    showSuccess('PDF processed successfully!');
+                    setTimeout(() => {
+                        displayResults(data);
+                        showPage('results');
+                    }, 1000);
+                } else {
+                    throw new Error(data.error || 'Processing failed. Please try again.');
+                }
+            })
+            .catch(error => {
+                console.error('Upload error:', error);
+                showError(`Processing failed: ${error.message}`);
+                showDebug(`Error details: ${error.message}\nAPI Base: ${API_BASE}\nBackend Status: ${backendHealthy ? 'Online' : 'Offline'}`);
+            })
+            .finally(() => {
+                setLoadingState(false);
+            });
+        }
+
+        function setLoadingState(loading) {
+            const spinner = document.getElementById('loadingSpinner');
+            const progressBar = document.getElementById('progressBar');
+            const processBtn = document.getElementById('processBtn');
+
+            if (loading) {
+                if (spinner) spinner.style.display = 'block';
+                if (progressBar) progressBar.style.display = 'block';
+                if (processBtn) {
+                    processBtn.textContent = 'Processing...';
+                    processBtn.disabled = true;
+                }
+            } else {
+                if (spinner) spinner.style.display = 'none';
+                if (progressBar) progressBar.style.display = 'none';
+                if (processBtn) {
+                    processBtn.textContent = 'Generate Summary';
+                    processBtn.disabled = false;
+                }
+                
+                const progressFill = document.getElementById('progressFill');
+                if (progressFill) progressFill.style.width = '0%';
+            }
+        }
+
+        function simulateProgress() {
+            let progress = 0;
+            const progressFill = document.getElementById('progressFill');
+            if (!progressFill) return;
+            
+            const progressInterval = setInterval(() => {
+                progress += Math.random() * 10;
+                if (progress >= 90) {
+                    progress = 90;
+                    clearInterval(progressInterval);
+                }
+                progressFill.style.width = progress + '%';
+            }, 200);
+
+           
+            setTimeout(() => {
+                clearInterval(progressInterval);
+                if (progressFill) progressFill.style.width = '100%';
+            }, 3000);
+        }
+
+        function displayResults(data) {
+            console.log('Displaying results:', data);
+
+            if (!data || !data.sections) {
+                showError('Invalid data received from server');
+                return;
+            }
+
+            
+            const resultLevel = document.getElementById('result-level');
+            const resultFilename = document.getElementById('result-filename');
+            
+            if (resultLevel) {
+                resultLevel.textContent = data.summary_level.charAt(0).toUpperCase() + data.summary_level.slice(1);
+            }
+            if (resultFilename) {
+                resultFilename.textContent = data.filename || 'Unknown';
+            }
+
+            
+            const tabsContainer = document.getElementById('sectionTabs');
+            const sectionsContainer = document.getElementById('sectionsContainer');
+            
+            if (!tabsContainer || !sectionsContainer) {
+                showError('Results container not found');
+                return;
+            }
+
+            tabsContainer.innerHTML = '';
+            sectionsContainer.innerHTML = '';
+
+            const sections = Object.keys(data.sections);
+            console.log('Sections found:', sections);
+
+            if (sections.length === 0) {
+                sectionsContainer.innerHTML = `
+                    <div class="section-content active">
+                        <h3>No sections detected</h3>
+                        <p>The PDF could not be parsed into standard academic sections. This might be a non-academic document or the sections are not clearly marked.</p>
+                    </div>`;
+                return;
+            }
+
+            sections.forEach((sectionName, index) => {
+                
+                const tabButton = document.createElement('button');
+                tabButton.className = `tab-button ${index === 0 ? 'active' : ''}`;
+                tabButton.textContent = sectionName.charAt(0).toUpperCase() + sectionName.slice(1).replace('_', ' ');
+                tabButton.onclick = () => showSection(sectionName);
+                tabsContainer.appendChild(tabButton);
+
+                
+                const sectionDiv = document.createElement('div');
+                sectionDiv.id = sectionName;
+                sectionDiv.className = `section-content ${index === 0 ? 'active' : ''}`;
+                
+                const summary = data.sections[sectionName];
+                const summaryText = Array.isArray(summary) ? summary.join(' ') : summary;
+                
+                sectionDiv.innerHTML = `
+                    <div class="audio-controls">
+                        <button class="audio-btn" onclick="playAudio('${sectionName}')">🔊 Play</button>
+                        <button class="audio-btn" onclick="pauseAudio()">⏸️ Pause</button>
+                    </div>
+                    <h3>${sectionName.charAt(0).toUpperCase() + sectionName.slice(1).replace('_', ' ')} Summary</h3>
+                    <div id="${sectionName}-content">
+                        ${Array.isArray(summary) 
+                            ? summary.map(sentence => `<p>${sentence}</p>`).join('')
+                            : `<p>${summary}</p>`
+                        }
+                    </div>
+                `;
+                sectionsContainer.appendChild(sectionDiv);
+            });
+
+           
+            if (data.mindmap && data.mindmap.children && data.mindmap.children.length > 0) {
+                const mindMapTab = document.createElement('button');
+                mindMapTab.className = 'tab-button';
+                mindMapTab.textContent = '🧠 Mind Map';
+                mindMapTab.onclick = () => showSection('mindmap');
+                tabsContainer.appendChild(mindMapTab);
+
+               
+                const mindMapDiv = document.createElement('div');
+                mindMapDiv.id = 'mindmap';
+                mindMapDiv.className = 'section-content';
+                mindMapDiv.innerHTML = `
+                    <h3>Visual Mind Map</h3>
+                    <div class="mind-map-container" id="mindMapContainer">
+                        <div style="display: flex; align-items: center; justify-content: center; height: 100%; color: #666; cursor: pointer;" onclick="initMindMap(summaryData.mindmap)">
+                            Click to load mind map...
+                        </div>
+                    </div>
+                `;
+                sectionsContainer.appendChild(mindMapDiv);
+            }
+
+            console.log('Results displayed successfully');
+        }
+
+        function showSection(sectionId) {
+            
+            document.querySelectorAll('.tab-button').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            document.querySelectorAll('.section-content').forEach(content => {
+                content.classList.remove('active');
+            });
+            
+           
+            const clickedTab = event.target;
+            if (clickedTab) {
+                clickedTab.classList.add('active');
+            }
+            
+            
+            const sectionContent = document.getElementById(sectionId);
+            if (sectionContent) {
+                sectionContent.classList.add('active');
+            }
+
+           
+            if (sectionId === 'mindmap' && summaryData && summaryData.mindmap) {
+                setTimeout(() => initMindMap(summaryData.mindmap), 100);
+            }
+        }
+
+      
+        function playAudio(section) {
+            console.log('Playing audio for section:', section);
+            
+            if (currentAudio) {
+                speechSynthesis.cancel();
+            }
+
+            const contentElement = document.getElementById(section + '-content');
+            if (!contentElement) {
+                showError('Content not found for audio playback');
+                return;
+            }
+
+            const content = contentElement.textContent;
+            if (!content.trim()) {
+                showError('No text content available for audio playback');
+                return;
+            }
+
+            if ('speechSynthesis' in window) {
+                const utterance = new SpeechSynthesisUtterance(content);
+                utterance.rate = 0.8;
+                utterance.pitch = 1.0;
+                utterance.volume = 0.8;
+                
+                utterance.onstart = () => {
+                    console.log('Speech started');
+                   
+                    const playBtn = event.target;
+                    if (playBtn) playBtn.disabled = true;
+                };
+                
+                utterance.onend = () => {
+                    console.log('Speech ended');
+                    currentAudio = null;
+                    
+                    document.querySelectorAll('.audio-btn').forEach(btn => {
+                        if (btn.textContent.includes('Play')) {
+                            btn.disabled = false;
+                        }
+                    });
+                };
+                
+                utterance.onerror = (event) => {
+                    console.error('Speech synthesis error:', event);
+                    showError('Audio playback failed');
+                    currentAudio = null;
+                    document.querySelectorAll('.audio-btn').forEach(btn => {
+                        if (btn.textContent.includes('Play')) {
+                            btn.disabled = false;
+                        }
+                    });
+                };
+                
+                currentAudio = utterance;
+                speechSynthesis.speak(utterance);
+            } else {
+                showError('Text-to-speech not supported in this browser');
+            }
+        }
+
+        function pauseAudio() {
+            if (speechSynthesis.speaking) {
+                speechSynthesis.cancel();
+                currentAudio = null;
+                console.log('Audio paused/stopped');
+                
+                
+                document.querySelectorAll('.audio-btn').forEach(btn => {
+                    if (btn.textContent.includes('Play')) {
+                        btn.disabled = false;
+                    }
+                });
+            }
+        }
+
+        
+        function showError(message) {
+            const errorDiv = document.getElementById('errorMessage');
+            if (errorDiv) {
+                errorDiv.textContent = message;
+                errorDiv.style.display = 'block';
+                setTimeout(() => {
+                    errorDiv.style.display = 'none';
+                }, 8000);
+            }
+            console.error(message);
+        }
+
+        function hideError() {
+            const errorDiv = document.getElementById('errorMessage');
+            if (errorDiv) {
+                errorDiv.style.display = 'none';
+            }
+        }
+
+        function showSuccess(message) {
+            const successDiv = document.getElementById('successMessage');
+            if (successDiv) {
+                successDiv.textContent = message;
+                successDiv.style.display = 'block';
+                setTimeout(() => {
+                    successDiv.style.display = 'none';
+                }, 3000);
+            }
+            console.log(message);
+        }
+
+        function showDebug(message) {
+            const debugDiv = document.getElementById('debugInfo');
+            if (debugDiv) {
+                debugDiv.textContent = message;
+                debugDiv.style.display = 'block';
+            }
+            console.debug(message);
+        }
+
+        function resetAndGoBack() {
+           
+            const fileInput = document.getElementById('fileInput');
+            const fileInfo = document.getElementById('fileInfo');
+            const processBtn = document.getElementById('processBtn');
+            
+            if (fileInput) fileInput.value = '';
+            if (fileInfo) fileInfo.style.display = 'none';
+            if (processBtn) processBtn.style.display = 'none';
+            
+            setLoadingState(false);
+            hideError();
+            
+            
+            selectedLevel = '';
+            summaryData = null;
+            
+            if (currentAudio) {
+                speechSynthesis.cancel();
+                currentAudio = null;
+            }
+            
+           
+            showPage('home');
+        }
+
+       
+        function initMindMap(data) {
+            const container = document.getElementById('mindMapContainer');
+            if (!container || !data) {
+                console.error('Mind map container or data not found');
+                return;
+            }
+            
+            console.log('Initializing mind map with data:', data);
+            container.innerHTML = ''; 
+            
+            try {
+                
+                const width = container.clientWidth || 800;
+                const height = container.clientHeight || 500;
+                
+                const svg = d3.select(container)
+                    .append('svg')
+                    .attr('width', width)
+                    .attr('height', height);
+                
+                const g = svg.append('g')
+                    .attr('transform', `translate(${width/2},${height/2})`);
+                
+               
+                const hierarchy = d3.hierarchy(data);
+                const tree = d3.tree().size([2 * Math.PI, Math.min(width, height) / 2 - 100]);
+                const root = tree(hierarchy);
+                
+               
+                g.selectAll('.link')
+                    .data(root.links())
+                    .enter().append('path')
+                    .attr('class', 'link')
+                    .attr('d', d3.linkRadial()
+                        .angle(d => d.x)
+                        .radius(d => d.y))
+                    .style('fill', 'none')
+                    .style('stroke', '#ccc')
+                    .style('stroke-width', 2);
+                
+               
+                const node = g.selectAll('.node')
+                    .data(root.descendants())
+                    .enter().append('g')
+                    .attr('class', 'node')
+                    .attr('transform', d => `
+                        rotate(${d.x * 180 / Math.PI - 90})
+                        translate(${d.y},0)
+                    `);
+                
+                node.append('circle')
+                    .attr('r', d => d.depth === 0 ? 8 : 5)
+                    .style('fill', d => {
+                        if (d.depth === 0) return '#667eea';
+                        if (d.depth === 1) return '#764ba2';
+                        return '#999';
+                    });
+                
+                node.append('text')
+                    .attr('dy', '.31em')
+                    .attr('x', d => d.x < Math.PI === !d.children ? 6 : -6)
+                    .style('text-anchor', d => d.x < Math.PI === !d.children ? 'start' : 'end')
+                    .attr('transform', d => d.x >= Math.PI ? 'rotate(180)' : null)
+                    .text(d => d.data.name)
+                    .style('font-size', d => d.depth === 0 ? '14px' : '12px')
+                    .style('font-weight', d => d.depth === 0 ? 'bold' : 'normal')
+                    .style('fill', '#333');
+
+                console.log('Mind map created successfully');
+                
+            } catch (error) {
+                console.error('Error creating mind map:', error);
+                container.innerHTML = `
+                    <div style="display: flex; align-items: center; justify-content: center; height: 100%; color: #666; flex-direction: column;">
+                        <p>Failed to load mind map</p>
+                        <small>Error: ${error.message}</small>
+                    </div>
+                `;
+            }
+        }
+
+       
+        document.addEventListener('keydown', function(e) {
+            if (e.ctrlKey || e.metaKey) {
+                switch(e.key) {
+                    case 'h':
+                        e.preventDefault();
+                        showPage('home');
+                        break;
+                    case 'u':
+                        e.preventDefault();
+                        if (selectedLevel) showPage('upload');
+                        break;
+                }
+            }
+            
+            
+            if (e.key === 'Escape') {
+                const currentPage = document.querySelector('.page.active')?.id;
+                if (currentPage === 'results') {
+                    resetAndGoBack();
+                } else if (currentPage !== 'home') {
+                    showPage('home');
+                }
+            }
+        });
+
+        
+        window.addEventListener('beforeunload', function() {
+            if (currentAudio) {
+                speechSynthesis.cancel();
+            }
+        });
+    </script>
+</body>
+</html>

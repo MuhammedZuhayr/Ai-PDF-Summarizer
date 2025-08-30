@@ -1,0 +1,1485 @@
+2025-08-29 09:26:41,598 - __main__ - INFO - PDF Summarizer initialized successfully
+2025-08-29 09:26:41,641 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.0.0.6:5000
+2025-08-29 09:26:41,642 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-29 09:26:41,647 - werkzeug - INFO -  * Restarting with stat
+2025-08-29 09:27:08,425 - __main__ - INFO - PDF Summarizer initialized successfully
+2025-08-29 09:27:08,447 - werkzeug - WARNING -  * Debugger is active!
+2025-08-29 09:27:08,458 - werkzeug - INFO -  * Debugger PIN: 105-481-047
+2025-08-29 09:27:34,694 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 09:27:34] "GET / HTTP/1.1" 200 -
+2025-08-29 09:49:06,195 - __main__ - INFO - PDF Summarizer initialized successfully
+2025-08-29 09:49:06,223 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.0.0.6:5000
+2025-08-29 09:49:06,224 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-29 09:49:06,227 - werkzeug - INFO -  * Restarting with stat
+2025-08-29 09:49:32,307 - __main__ - INFO - PDF Summarizer initialized successfully
+2025-08-29 09:49:32,320 - werkzeug - WARNING -  * Debugger is active!
+2025-08-29 09:49:32,328 - werkzeug - INFO -  * Debugger PIN: 105-481-047
+2025-08-29 09:53:22,267 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 09:53:22] "GET / HTTP/1.1" 200 -
+2025-08-29 09:56:48,095 - __main__ - ERROR - Health check failed: KeyBERT.extract_keywords() got an unexpected keyword argument 'top_k'. Did you mean 'top_n'?
+2025-08-29 09:56:48,097 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 09:56:48] "[35m[1mGET /health HTTP/1.1[0m" 500 -
+2025-08-29 09:56:48,165 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 09:56:48] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 204 -
+2025-08-29 09:57:48,478 - werkzeug - INFO -  * Detected change in 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\app.py', reloading
+2025-08-29 09:57:50,506 - werkzeug - INFO -  * Restarting with stat
+2025-08-29 09:58:15,052 - __main__ - INFO - PDF Summarizer initialized successfully
+2025-08-29 09:58:15,077 - werkzeug - WARNING -  * Debugger is active!
+2025-08-29 09:58:15,087 - werkzeug - INFO -  * Debugger PIN: 105-481-047
+2025-08-29 09:58:40,335 - __main__ - ERROR - Health check failed: KeyBERT.extract_keywords() got an unexpected keyword argument 'top_k'. Did you mean 'top_n'?
+2025-08-29 09:58:40,338 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 09:58:40] "[35m[1mGET /health HTTP/1.1[0m" 500 -
+2025-08-29 09:58:40,377 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 09:58:40] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 204 -
+2025-08-29 09:58:52,415 - __main__ - ERROR - Health check failed: KeyBERT.extract_keywords() got an unexpected keyword argument 'top_k'. Did you mean 'top_n'?
+2025-08-29 09:58:52,416 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 09:58:52] "[35m[1mGET /health HTTP/1.1[0m" 500 -
+2025-08-29 09:58:52,491 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 09:58:52] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 204 -
+2025-08-29 15:29:26,162 - __main__ - INFO - PDF Summarizer initialized successfully
+2025-08-29 15:29:26,197 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.0.0.6:5000
+2025-08-29 15:29:26,197 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-29 15:29:26,200 - werkzeug - INFO -  * Restarting with stat
+2025-08-29 15:29:52,160 - __main__ - INFO - PDF Summarizer initialized successfully
+2025-08-29 15:29:52,175 - werkzeug - WARNING -  * Debugger is active!
+2025-08-29 15:29:52,183 - werkzeug - INFO -  * Debugger PIN: 105-481-047
+2025-08-29 15:30:56,470 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 15:30:56] "GET / HTTP/1.1" 200 -
+2025-08-29 15:30:56,723 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 15:30:56] "GET /health HTTP/1.1" 200 -
+2025-08-29 15:31:17,894 - __main__ - INFO - Processing PDF: Vote of Thanks content1.pdf -> 20250829_153117_Vote_of_Thanks_content1.pdf with level: medium
+2025-08-29 15:31:17,927 - __main__ - INFO - Processing PDF with 1 pages
+2025-08-29 15:31:17,988 - __main__ - INFO - Successfully extracted 3096 characters from PDF
+2025-08-29 15:31:17,993 - __main__ - INFO - Detected sections: ['content']
+2025-08-29 15:31:18,006 - __main__ - ERROR - Error in summarization: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+Traceback (most recent call last):
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\app.py", line 178, in generate_summary
+    sentences = sent_tokenize(text)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 119, in sent_tokenize
+    tokenizer = _get_punkt_tokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 105, in _get_punkt_tokenizer
+    return PunktTokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1744, in __init__
+    self.load_lang(lang)
+    ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1749, in load_lang
+    lang_dir = find(f"tokenizers/punkt_tab/{lang}/")
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\data.py", line 579, in find
+    raise LookupError(resource_not_found)
+LookupError: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+
+2025-08-29 15:31:18,010 - __main__ - WARNING - Failed to summarize section 'content': 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2025-08-29 15:31:18,020 - __main__ - ERROR - Error processing PDF: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+Traceback (most recent call last):
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\app.py", line 178, in generate_summary
+    sentences = sent_tokenize(text)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 119, in sent_tokenize
+    tokenizer = _get_punkt_tokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 105, in _get_punkt_tokenizer
+    return PunktTokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1744, in __init__
+    self.load_lang(lang)
+    ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1749, in load_lang
+    lang_dir = find(f"tokenizers/punkt_tab/{lang}/")
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\data.py", line 579, in find
+    raise LookupError(resource_not_found)
+LookupError: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\app.py", line 560, in upload_and_process
+    summary = summarizer.generate_summary(section_text, summary_level)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\app.py", line 263, in generate_summary
+    sentences = sent_tokenize(text)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 119, in sent_tokenize
+    tokenizer = _get_punkt_tokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 105, in _get_punkt_tokenizer
+    return PunktTokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1744, in __init__
+    self.load_lang(lang)
+    ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1749, in load_lang
+    lang_dir = find(f"tokenizers/punkt_tab/{lang}/")
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\data.py", line 579, in find
+    raise LookupError(resource_not_found)
+LookupError: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\app.py", line 573, in upload_and_process
+    sentences = sent_tokenize(section_text)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 119, in sent_tokenize
+    tokenizer = _get_punkt_tokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 105, in _get_punkt_tokenizer
+    return PunktTokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1744, in __init__
+    self.load_lang(lang)
+    ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1749, in load_lang
+    lang_dir = find(f"tokenizers/punkt_tab/{lang}/")
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\data.py", line 579, in find
+    raise LookupError(resource_not_found)
+LookupError: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+
+2025-08-29 15:31:18,024 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 15:31:18] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-08-29 15:31:46,979 - __main__ - INFO - Processing PDF: Vote of Thanks content1.pdf -> 20250829_153146_Vote_of_Thanks_content1.pdf with level: medium
+2025-08-29 15:31:46,982 - __main__ - INFO - Processing PDF with 1 pages
+2025-08-29 15:31:47,003 - __main__ - INFO - Successfully extracted 3096 characters from PDF
+2025-08-29 15:31:47,005 - __main__ - INFO - Detected sections: ['content']
+2025-08-29 15:31:47,010 - __main__ - ERROR - Error in summarization: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+Traceback (most recent call last):
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\app.py", line 178, in generate_summary
+    sentences = sent_tokenize(text)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 119, in sent_tokenize
+    tokenizer = _get_punkt_tokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 105, in _get_punkt_tokenizer
+    return PunktTokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1744, in __init__
+    self.load_lang(lang)
+    ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1749, in load_lang
+    lang_dir = find(f"tokenizers/punkt_tab/{lang}/")
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\data.py", line 579, in find
+    raise LookupError(resource_not_found)
+LookupError: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+
+2025-08-29 15:31:47,014 - __main__ - WARNING - Failed to summarize section 'content': 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2025-08-29 15:31:47,022 - __main__ - ERROR - Error processing PDF: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+Traceback (most recent call last):
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\app.py", line 178, in generate_summary
+    sentences = sent_tokenize(text)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 119, in sent_tokenize
+    tokenizer = _get_punkt_tokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 105, in _get_punkt_tokenizer
+    return PunktTokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1744, in __init__
+    self.load_lang(lang)
+    ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1749, in load_lang
+    lang_dir = find(f"tokenizers/punkt_tab/{lang}/")
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\data.py", line 579, in find
+    raise LookupError(resource_not_found)
+LookupError: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\app.py", line 560, in upload_and_process
+    summary = summarizer.generate_summary(section_text, summary_level)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\app.py", line 263, in generate_summary
+    sentences = sent_tokenize(text)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 119, in sent_tokenize
+    tokenizer = _get_punkt_tokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 105, in _get_punkt_tokenizer
+    return PunktTokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1744, in __init__
+    self.load_lang(lang)
+    ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1749, in load_lang
+    lang_dir = find(f"tokenizers/punkt_tab/{lang}/")
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\data.py", line 579, in find
+    raise LookupError(resource_not_found)
+LookupError: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\app.py", line 573, in upload_and_process
+    sentences = sent_tokenize(section_text)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 119, in sent_tokenize
+    tokenizer = _get_punkt_tokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 105, in _get_punkt_tokenizer
+    return PunktTokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1744, in __init__
+    self.load_lang(lang)
+    ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1749, in load_lang
+    lang_dir = find(f"tokenizers/punkt_tab/{lang}/")
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\data.py", line 579, in find
+    raise LookupError(resource_not_found)
+LookupError: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+
+2025-08-29 15:31:47,028 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 15:31:47] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-08-29 15:32:03,257 - __main__ - INFO - Processing PDF: Vote of Thanks content1.pdf -> 20250829_153203_Vote_of_Thanks_content1.pdf with level: medium
+2025-08-29 15:32:03,260 - __main__ - INFO - Processing PDF with 1 pages
+2025-08-29 15:32:03,281 - __main__ - INFO - Successfully extracted 3096 characters from PDF
+2025-08-29 15:32:03,283 - __main__ - INFO - Detected sections: ['content']
+2025-08-29 15:32:03,288 - __main__ - ERROR - Error in summarization: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+Traceback (most recent call last):
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\app.py", line 178, in generate_summary
+    sentences = sent_tokenize(text)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 119, in sent_tokenize
+    tokenizer = _get_punkt_tokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 105, in _get_punkt_tokenizer
+    return PunktTokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1744, in __init__
+    self.load_lang(lang)
+    ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1749, in load_lang
+    lang_dir = find(f"tokenizers/punkt_tab/{lang}/")
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\data.py", line 579, in find
+    raise LookupError(resource_not_found)
+LookupError: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+
+2025-08-29 15:32:03,292 - __main__ - WARNING - Failed to summarize section 'content': 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2025-08-29 15:32:03,300 - __main__ - ERROR - Error processing PDF: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+Traceback (most recent call last):
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\app.py", line 178, in generate_summary
+    sentences = sent_tokenize(text)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 119, in sent_tokenize
+    tokenizer = _get_punkt_tokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 105, in _get_punkt_tokenizer
+    return PunktTokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1744, in __init__
+    self.load_lang(lang)
+    ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1749, in load_lang
+    lang_dir = find(f"tokenizers/punkt_tab/{lang}/")
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\data.py", line 579, in find
+    raise LookupError(resource_not_found)
+LookupError: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\app.py", line 560, in upload_and_process
+    summary = summarizer.generate_summary(section_text, summary_level)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\app.py", line 263, in generate_summary
+    sentences = sent_tokenize(text)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 119, in sent_tokenize
+    tokenizer = _get_punkt_tokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 105, in _get_punkt_tokenizer
+    return PunktTokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1744, in __init__
+    self.load_lang(lang)
+    ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1749, in load_lang
+    lang_dir = find(f"tokenizers/punkt_tab/{lang}/")
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\data.py", line 579, in find
+    raise LookupError(resource_not_found)
+LookupError: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\app.py", line 573, in upload_and_process
+    sentences = sent_tokenize(section_text)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 119, in sent_tokenize
+    tokenizer = _get_punkt_tokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 105, in _get_punkt_tokenizer
+    return PunktTokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1744, in __init__
+    self.load_lang(lang)
+    ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1749, in load_lang
+    lang_dir = find(f"tokenizers/punkt_tab/{lang}/")
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\data.py", line 579, in find
+    raise LookupError(resource_not_found)
+LookupError: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+
+2025-08-29 15:32:03,305 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 15:32:03] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-08-29 15:32:48,363 - __main__ - INFO - Processing PDF: Vote of Thanks content1.pdf -> 20250829_153248_Vote_of_Thanks_content1.pdf with level: detailed
+2025-08-29 15:32:48,367 - __main__ - INFO - Processing PDF with 1 pages
+2025-08-29 15:32:48,388 - __main__ - INFO - Successfully extracted 3096 characters from PDF
+2025-08-29 15:32:48,390 - __main__ - INFO - Detected sections: ['content']
+2025-08-29 15:32:48,397 - __main__ - ERROR - Error in summarization: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+Traceback (most recent call last):
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\app.py", line 178, in generate_summary
+    sentences = sent_tokenize(text)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 119, in sent_tokenize
+    tokenizer = _get_punkt_tokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 105, in _get_punkt_tokenizer
+    return PunktTokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1744, in __init__
+    self.load_lang(lang)
+    ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1749, in load_lang
+    lang_dir = find(f"tokenizers/punkt_tab/{lang}/")
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\data.py", line 579, in find
+    raise LookupError(resource_not_found)
+LookupError: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+
+2025-08-29 15:32:48,401 - __main__ - WARNING - Failed to summarize section 'content': 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2025-08-29 15:32:48,410 - __main__ - ERROR - Error processing PDF: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+Traceback (most recent call last):
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\app.py", line 178, in generate_summary
+    sentences = sent_tokenize(text)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 119, in sent_tokenize
+    tokenizer = _get_punkt_tokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 105, in _get_punkt_tokenizer
+    return PunktTokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1744, in __init__
+    self.load_lang(lang)
+    ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1749, in load_lang
+    lang_dir = find(f"tokenizers/punkt_tab/{lang}/")
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\data.py", line 579, in find
+    raise LookupError(resource_not_found)
+LookupError: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\app.py", line 560, in upload_and_process
+    summary = summarizer.generate_summary(section_text, summary_level)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\app.py", line 263, in generate_summary
+    sentences = sent_tokenize(text)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 119, in sent_tokenize
+    tokenizer = _get_punkt_tokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 105, in _get_punkt_tokenizer
+    return PunktTokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1744, in __init__
+    self.load_lang(lang)
+    ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1749, in load_lang
+    lang_dir = find(f"tokenizers/punkt_tab/{lang}/")
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\data.py", line 579, in find
+    raise LookupError(resource_not_found)
+LookupError: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\app.py", line 573, in upload_and_process
+    sentences = sent_tokenize(section_text)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 119, in sent_tokenize
+    tokenizer = _get_punkt_tokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 105, in _get_punkt_tokenizer
+    return PunktTokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1744, in __init__
+    self.load_lang(lang)
+    ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1749, in load_lang
+    lang_dir = find(f"tokenizers/punkt_tab/{lang}/")
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\data.py", line 579, in find
+    raise LookupError(resource_not_found)
+LookupError: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+
+2025-08-29 15:32:48,415 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 15:32:48] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-08-29 15:33:52,361 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 15:33:52] "GET /health HTTP/1.1" 200 -
+2025-08-29 15:34:07,907 - __main__ - INFO - Processing PDF: Vote of Thanks content1.pdf -> 20250829_153407_Vote_of_Thanks_content1.pdf with level: detailed
+2025-08-29 15:34:07,911 - __main__ - INFO - Processing PDF with 1 pages
+2025-08-29 15:34:07,934 - __main__ - INFO - Successfully extracted 3096 characters from PDF
+2025-08-29 15:34:07,937 - __main__ - INFO - Detected sections: ['content']
+2025-08-29 15:34:07,946 - __main__ - ERROR - Error in summarization: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+Traceback (most recent call last):
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\app.py", line 178, in generate_summary
+    sentences = sent_tokenize(text)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 119, in sent_tokenize
+    tokenizer = _get_punkt_tokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 105, in _get_punkt_tokenizer
+    return PunktTokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1744, in __init__
+    self.load_lang(lang)
+    ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1749, in load_lang
+    lang_dir = find(f"tokenizers/punkt_tab/{lang}/")
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\data.py", line 579, in find
+    raise LookupError(resource_not_found)
+LookupError: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+
+2025-08-29 15:34:07,950 - __main__ - WARNING - Failed to summarize section 'content': 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2025-08-29 15:34:07,961 - __main__ - ERROR - Error processing PDF: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+Traceback (most recent call last):
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\app.py", line 178, in generate_summary
+    sentences = sent_tokenize(text)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 119, in sent_tokenize
+    tokenizer = _get_punkt_tokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 105, in _get_punkt_tokenizer
+    return PunktTokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1744, in __init__
+    self.load_lang(lang)
+    ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1749, in load_lang
+    lang_dir = find(f"tokenizers/punkt_tab/{lang}/")
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\data.py", line 579, in find
+    raise LookupError(resource_not_found)
+LookupError: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\app.py", line 560, in upload_and_process
+    summary = summarizer.generate_summary(section_text, summary_level)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\app.py", line 263, in generate_summary
+    sentences = sent_tokenize(text)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 119, in sent_tokenize
+    tokenizer = _get_punkt_tokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 105, in _get_punkt_tokenizer
+    return PunktTokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1744, in __init__
+    self.load_lang(lang)
+    ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1749, in load_lang
+    lang_dir = find(f"tokenizers/punkt_tab/{lang}/")
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\data.py", line 579, in find
+    raise LookupError(resource_not_found)
+LookupError: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\app.py", line 573, in upload_and_process
+    sentences = sent_tokenize(section_text)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 119, in sent_tokenize
+    tokenizer = _get_punkt_tokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 105, in _get_punkt_tokenizer
+    return PunktTokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1744, in __init__
+    self.load_lang(lang)
+    ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1749, in load_lang
+    lang_dir = find(f"tokenizers/punkt_tab/{lang}/")
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\data.py", line 579, in find
+    raise LookupError(resource_not_found)
+LookupError: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+
+2025-08-29 15:34:07,965 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 15:34:07] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-08-29 15:34:21,049 - __main__ - INFO - Processing PDF: Vote of Thanks content1.pdf -> 20250829_153421_Vote_of_Thanks_content1.pdf with level: detailed
+2025-08-29 15:34:21,054 - __main__ - INFO - Processing PDF with 1 pages
+2025-08-29 15:34:21,079 - __main__ - INFO - Successfully extracted 3096 characters from PDF
+2025-08-29 15:34:21,082 - __main__ - INFO - Detected sections: ['content']
+2025-08-29 15:34:21,090 - __main__ - ERROR - Error in summarization: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+Traceback (most recent call last):
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\app.py", line 178, in generate_summary
+    sentences = sent_tokenize(text)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 119, in sent_tokenize
+    tokenizer = _get_punkt_tokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 105, in _get_punkt_tokenizer
+    return PunktTokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1744, in __init__
+    self.load_lang(lang)
+    ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1749, in load_lang
+    lang_dir = find(f"tokenizers/punkt_tab/{lang}/")
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\data.py", line 579, in find
+    raise LookupError(resource_not_found)
+LookupError: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+
+2025-08-29 15:34:21,096 - __main__ - WARNING - Failed to summarize section 'content': 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+2025-08-29 15:34:21,106 - __main__ - ERROR - Error processing PDF: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+Traceback (most recent call last):
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\app.py", line 178, in generate_summary
+    sentences = sent_tokenize(text)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 119, in sent_tokenize
+    tokenizer = _get_punkt_tokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 105, in _get_punkt_tokenizer
+    return PunktTokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1744, in __init__
+    self.load_lang(lang)
+    ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1749, in load_lang
+    lang_dir = find(f"tokenizers/punkt_tab/{lang}/")
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\data.py", line 579, in find
+    raise LookupError(resource_not_found)
+LookupError: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\app.py", line 560, in upload_and_process
+    summary = summarizer.generate_summary(section_text, summary_level)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\app.py", line 263, in generate_summary
+    sentences = sent_tokenize(text)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 119, in sent_tokenize
+    tokenizer = _get_punkt_tokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 105, in _get_punkt_tokenizer
+    return PunktTokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1744, in __init__
+    self.load_lang(lang)
+    ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1749, in load_lang
+    lang_dir = find(f"tokenizers/punkt_tab/{lang}/")
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\data.py", line 579, in find
+    raise LookupError(resource_not_found)
+LookupError: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\app.py", line 573, in upload_and_process
+    sentences = sent_tokenize(section_text)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 119, in sent_tokenize
+    tokenizer = _get_punkt_tokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\__init__.py", line 105, in _get_punkt_tokenizer
+    return PunktTokenizer(language)
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1744, in __init__
+    self.load_lang(lang)
+    ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\tokenize\punkt.py", line 1749, in load_lang
+    lang_dir = find(f"tokenizers/punkt_tab/{lang}/")
+  File "C:\Users\MUHAMMED_ZUHAYR\OneDrive\Desktop\ai-pdf-summarizer\venv\Lib\site-packages\nltk\data.py", line 579, in find
+    raise LookupError(resource_not_found)
+LookupError: 
+**********************************************************************
+  Resource [93mpunkt_tab[0m not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  [31m>>> import nltk
+  >>> nltk.download('punkt_tab')
+  [0m
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load [93mtokenizers/punkt_tab/english/[0m
+
+  Searched in:
+    - 'C:\\Users\\MUHAMMED_ZUHAYR/nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\share\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\OneDrive\\Desktop\\ai-pdf-summarizer\\venv\\lib\\nltk_data'
+    - 'C:\\Users\\MUHAMMED_ZUHAYR\\AppData\\Roaming\\nltk_data'
+    - 'C:\\nltk_data'
+    - 'D:\\nltk_data'
+    - 'E:\\nltk_data'
+**********************************************************************
+
+
+2025-08-29 15:34:21,112 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 15:34:21] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2025-08-29 20:52:49,932 - __main__ - INFO - PDF Summarizer initialized successfully
+2025-08-29 20:52:49,979 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.0.0.4:5000
+2025-08-29 20:52:49,980 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-29 20:52:49,985 - werkzeug - INFO -  * Restarting with stat
+2025-08-29 20:53:16,894 - __main__ - INFO - PDF Summarizer initialized successfully
+2025-08-29 20:53:16,918 - werkzeug - WARNING -  * Debugger is active!
+2025-08-29 20:53:16,939 - werkzeug - INFO -  * Debugger PIN: 105-481-047
+2025-08-29 20:53:41,234 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 20:53:41] "GET /health HTTP/1.1" 200 -
+2025-08-29 20:53:41,322 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 20:53:41] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 204 -
+2025-08-29 20:53:56,109 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 20:53:56] "GET / HTTP/1.1" 200 -
+2025-08-29 20:53:56,440 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 20:53:56] "GET /health HTTP/1.1" 200 -
+2025-08-29 20:54:13,187 - __main__ - INFO - Processing PDF: Vote of Thanks content1.pdf -> 20250829_205413_Vote_of_Thanks_content1.pdf with level: short
+2025-08-29 20:54:13,213 - __main__ - INFO - Processing PDF with 1 pages
+2025-08-29 20:54:13,266 - __main__ - INFO - Successfully extracted 3096 characters from PDF
+2025-08-29 20:54:13,270 - __main__ - INFO - Detected sections: ['content']
+2025-08-29 20:54:16,870 - __main__ - INFO - Successfully processed Vote of Thanks content1.pdf - 1 sections summarized in 3.69s
+2025-08-29 20:54:16,871 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 20:54:16] "POST /upload HTTP/1.1" 200 -
+2025-08-29 20:55:47,249 - __main__ - INFO - Processing PDF: Vote of Thanks content1.pdf -> 20250829_205547_Vote_of_Thanks_content1.pdf with level: detailed
+2025-08-29 20:55:47,253 - __main__ - INFO - Processing PDF with 1 pages
+2025-08-29 20:55:47,284 - __main__ - INFO - Successfully extracted 3096 characters from PDF
+2025-08-29 20:55:47,288 - __main__ - INFO - Detected sections: ['content']
+2025-08-29 20:55:50,620 - __main__ - INFO - Successfully processed Vote of Thanks content1.pdf - 1 sections summarized in 3.38s
+2025-08-29 20:55:50,621 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 20:55:50] "POST /upload HTTP/1.1" 200 -
+2025-08-30 11:01:14,056 - __main__ - INFO - PDF Summarizer initialized successfully
+2025-08-30 11:01:14,100 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.0.0.4:5000
+2025-08-30 11:01:14,101 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-30 11:01:14,106 - werkzeug - INFO -  * Restarting with stat
+2025-08-30 11:01:38,810 - __main__ - INFO - PDF Summarizer initialized successfully
+2025-08-30 11:01:38,825 - werkzeug - WARNING -  * Debugger is active!
+2025-08-30 11:01:38,833 - werkzeug - INFO -  * Debugger PIN: 960-800-010
+2025-08-30 11:02:36,881 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 11:02:36] "GET / HTTP/1.1" 200 -
+2025-08-30 11:02:37,300 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 11:02:37] "GET /health HTTP/1.1" 200 -
+2025-08-30 11:02:50,226 - __main__ - INFO - Processing PDF: Vote of Thanks content1.pdf -> 20250830_110250_Vote_of_Thanks_content1.pdf with level: medium
+2025-08-30 11:02:50,248 - __main__ - INFO - Processing PDF with 1 pages
+2025-08-30 11:02:50,305 - __main__ - INFO - Successfully extracted 3096 characters from PDF
+2025-08-30 11:02:50,310 - __main__ - INFO - Detected sections: ['content']
+2025-08-30 11:02:53,929 - __main__ - INFO - Successfully processed Vote of Thanks content1.pdf - 1 sections summarized in 3.72s
+2025-08-30 11:02:53,931 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 11:02:53] "POST /upload HTTP/1.1" 200 -
